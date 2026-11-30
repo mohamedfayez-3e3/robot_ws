@@ -17,6 +17,7 @@ install(
 install(
   PROGRAMS
     scripts/gripper_control.py
+    scripts/pick_and_place.py
   DESTINATION
     lib/${PROJECT_NAME}
 )
