@@ -14,11 +14,13 @@ install(
   DESTINATION
     share/${PROJECT_NAME}
 )
+
 install(
   PROGRAMS
     scripts/gripper_control.py
-    scripts/pick_and_place.py
+    scripts/esp32_bridge.py
   DESTINATION
     lib/${PROJECT_NAME}
 )
+
 ament_package()

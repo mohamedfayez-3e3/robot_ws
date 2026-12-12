@@ -1,0 +1,23 @@
+esp32_bridge:
+  ros__parameters:
+
+    joint_names:
+      - shoulder_joint
+      - arm_1_joint
+      - arm_2_joint
+      - wrist_1_joint
+      - wrist_2_joint
+      - gripper_position_joint
+
+    joint_offsets_deg: [0.0, 0.0, 0.0, 0.0, 0.0]
+
+    joint_directions: [1, 1, 1, 1, 1]
+
+    gripper_open_deg: 30.0
+    gripper_close_deg: 120.0
+
+    publish_rate: 10.0
+
+    connection_timeout: 5.0
+
+    joint_state_timeout: 1.0
